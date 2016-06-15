@@ -1,7 +1,7 @@
 # Configuration Settings
 Both config files go inside the domain specific folder for each portal you are running on an instance.
 ## config.js
-The example file is at ./config_examples/config.js:
+The example file is at [config_examples/config.js](https://github.com/pmlrsg/GISportal/blob/master/config_examples/config.js):
 
 | Variable                      | Description                                                                                                                                                                                         | Possible Values                                                    | Default      |
 |-------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------|--------------|

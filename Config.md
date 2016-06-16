@@ -7,7 +7,7 @@ Both `config.js` & `server-config.js` files go inside the domain specific folder
 
 The example file is at [config_examples/config.js](https://github.com/pmlrsg/GISportal/blob/master/config_examples/config.js)
 
-It goes in the domain folder: `config/site_settings/<domain>`
+It goes in the domain folder: `config/site_settings/<domain>/config.js`
 
 | Variable                      | Description                                                                                                                                                                                         | Possible Values                                                    | Default      |
 |-------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------|--------------|
@@ -49,7 +49,7 @@ Once these settings have been changed, they will be applied when any user (re)lo
 
 The example file is at [config_examples/global-config-server.js](https://github.com/pmlrsg/GISportal/blob/master/config_examples/global-config-server.js)
 
-It goes in the base of the config path `config/`
+It goes in the base of the config path `config/global-config-server.js`
 
 | Variable | Description                                                                                                                                                              | Possible Values |
 |----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
@@ -63,7 +63,7 @@ Once these settings have been changed, node will need to be restarted to apply t
 
 The example file is at [config_examples/config-server-template.js](https://github.com/pmlrsg/GISportal/blob/master/config_examples/config-server-template.js):
 
-It goes in the domain folder: `config/site_settings/<domain>`
+It goes in the domain folder: `config/site_settings/<domain>/config-server-template.js`
 
 | Variable | Description                                                                                                                           | Possible Values  |
 |----------|---------------------------------------------------------------------------------------------------------------------------------------|------------------|

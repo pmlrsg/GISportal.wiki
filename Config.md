@@ -5,7 +5,9 @@ Both `config.js` & `server-config.js` files go inside the domain specific folder
 
 ## config.js
 
-The example file is at [config_examples/config.js](https://github.com/pmlrsg/GISportal/blob/master/config_examples/config.js):
+The example file is at [config_examples/config.js](https://github.com/pmlrsg/GISportal/blob/master/config_examples/config.js)
+
+It goes in the domain folder: `config/site_settings/DOMAIN`
 
 | Variable                      | Description                                                                                                                                                                                         | Possible Values                                                    | Default      |
 |-------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------|--------------|
@@ -45,7 +47,9 @@ Once these settings have been changed, they will be applied when any user (re)lo
 ## global-config-server.js
 
 
-The example file is at [config_examples/global-config-server.js](https://github.com/pmlrsg/GISportal/blob/master/config_examples/global-config-server.js):
+The example file is at [config_examples/global-config-server.js](https://github.com/pmlrsg/GISportal/blob/master/config_examples/global-config-server.js)
+
+It goes in the base of the config path `config/`
 
 | Variable | Description                                                                                                                                                              | Possible Values |
 |----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
@@ -53,14 +57,18 @@ The example file is at [config_examples/global-config-server.js](https://github.
 | redisURL | The URL of the redis database to be used                                                                                                                                 | URL             |
 | session  | An Object containing 'secret' (any secret string) and an 'age'  (The max age of a session).<br/>If age is set to 0, the session will be killed when the user closes a window | Object          |
 
+Once these settings have been changed, node will need to be restarted to apply these changes.
 
 ## config-server.js
 
 The example file is at [config_examples/config-server-template.js](https://github.com/pmlrsg/GISportal/blob/master/config_examples/config-server-template.js):
 
+It goes in the domain folder: `config/site_settings/DOMAIN`
 
 | Variable | Description                                                                                                                           | Possible Values  |
 |----------|---------------------------------------------------------------------------------------------------------------------------------------|------------------|
 | admins   | A list of emails of users that you would like to have admin privileges on this portal                                                 | Array of Strings |
 | auth     | The google authentication settings for this portal (See [installation](https://github.com/pmlrsg/GISportal/wiki/install_script#auth)) | Object           |
 | cssFile  | The CSS file that you would like the portal to use. Options are in `html/css` (do not include '.css' or '.css.map' extension)           | String           |
+
+Once these settings have been changed, node will need to be restarted to apply these changes.

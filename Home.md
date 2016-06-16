@@ -5,7 +5,7 @@ Welcome to the GISportal wiki!
 - Installation script
 - Docker setup
 - [Configuration](https://github.com/pmlrsg/GISportal/wiki/Config) - [client](https://github.com/pmlrsg/GISportal/wiki/Config#configjs), [server](https://github.com/pmlrsg/GISportal/wiki/Config#config-serverjs), [global](https://github.com/pmlrsg/GISportal/wiki/Config#global-config-serverjs)
-- How to create a View
+- [How to create a View](https://github.com/pmlrsg/GISportal/wiki/Views)
 - How to add markdown to indicators/providers/etc.
 - How to add vector layers
 - Analytics setup

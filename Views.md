@@ -1,5 +1,3 @@
-# Views
-
 Views allow you to specify some variables to load predefined layers and map areas when a user clicks on them.
 
 View files go into the views folder in the domain folder: `config/site_settings/<domain>/views/<view_name>.json`

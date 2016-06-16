@@ -18,4 +18,43 @@ The example file is at [config_examples/view.json](https://github.com/pmlrsg/GIS
 | projection      | Would you like to display a different projection? (Will only be displayed if compatible with the basemap                                 | 'EPSG:3857'                   |
 | title           | The title of the view for the user to see                                                                                                | 'Example View'                |
 
-## How To Filter
+## How To Filter (layerListFilter & layerLoadFilter)
+
+To filter both the layers you would like to list and load, you must set the relevant variables to a list of objects that replicate the `gisportal.layers` object.
+
+Here are some examples:
+
+    "layerListFilter": [
+        {
+            "tags":{
+                "data_provider":"CEH",
+                "interval":"Daily"
+            }
+        },
+        {
+            "tags":{
+                "data_provider":"CNRS"
+            }
+        }
+    ]
+
+The above example would list any layers that are Daily CEH layers OR any CNRS layers
+
+    "layerLoadFilter": [
+        {
+            "tags":{
+                "data_provider":"CEH",
+                "interval":"Daily"
+            },
+            "urlName":"SWnet"
+        },
+        {
+            "tags":{
+                "data_provider":"CNRS",
+                "interval":"Daily"
+            },
+            "urlName":"SWnet"
+        }
+    ]
+
+The above example would load any layers that are Daily CEH with the urlName of SWnet layers AND any Daily CNRS layers with the urlName of SWnet

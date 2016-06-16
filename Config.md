@@ -1,7 +1,10 @@
 # Configuration Settings
 Both `config.js` & `server-config.js` files go inside the domain specific folder for each portal you are running on an instance.
 `global-server-config.js` goes just inside the `config` folder
+
+
 ## config.js
+
 The example file is at [config_examples/config.js](https://github.com/pmlrsg/GISportal/blob/master/config_examples/config.js):
 
 | Variable                      | Description                                                                                                                                                                                         | Possible Values                                                    | Default      |
@@ -38,9 +41,8 @@ The example file is at [config_examples/config.js](https://github.com/pmlrsg/GIS
 
 Once these settings have been changed, they will be applied when any user (re)loads the portal. There is no need to restart node or anything.
 
+
 ## global-config-server.js
-
-
 
 
 The example file is at [config_examples/global-config-server.js](https://github.com/pmlrsg/GISportal/blob/master/config_examples/global-config-server.js):
@@ -50,3 +52,15 @@ The example file is at [config_examples/global-config-server.js](https://github.
 | appPort  | The port that the node application will run on                                                                                                                           | Int             |
 | redisURL | The URL of the redis database to be used                                                                                                                                 | URL             |
 | session  | An Object containing 'secret' (any secret string) and an 'age'  (The max age of a session).<br/>If age is set to 0, the session will be killed when the user closes a window | Object          |
+
+
+## config-server.js
+
+The example file is at [config_examples/config-server-template.js](https://github.com/pmlrsg/GISportal/blob/master/config_examples/config-server-template.js):
+
+
+| Variable | Description                                                                                                                           | Possible Values  |
+|----------|---------------------------------------------------------------------------------------------------------------------------------------|------------------|
+| admins   | A list of emails of users that you would like to have admin privileges on this portal                                                 | Array of Strings |
+| auth     | The google authentication settings for this portal (See [installation](https://github.com/pmlrsg/GISportal/wiki/install_script#auth)) | Object           |
+| cssFile  | The CSS file that you would like the portal to use. Options are in `html/css` (do not include '.css' or '.css.map' extension)           | String           |

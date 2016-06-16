@@ -1,0 +1,5 @@
+## Additional Indicator Information ##
+
+To give users more information, you can set up some markdown files that can be shown on indicators.
+
+To do this you need to create a markdown folder inside the domain level folder: `config/site_settings/<domain>/markdown`. Inside this folder you should create a folder for each of the layer tags that you want to describe further (Any hidden categories will still be added to the markdown). Finally fill each tag folder with markdown files in the format: `tag value.md` where `tag value` is the lowercase value of the tag with slashes replaced by underscores e.g. markdown for a layer with the niceName of `Chlorophyll-a / Microphytoplankton` should go into a fie with the path: `config/site_settings/<domain>/markdown/niceName/chlorophyll-a _ microphytoplankton.md` .

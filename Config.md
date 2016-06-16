@@ -1,5 +1,6 @@
 # Configuration Settings
-Both config files go inside the domain specific folder for each portal you are running on an instance.
+Both `config.js` & `server-config.js` files go inside the domain specific folder for each portal you are running on an instance.
+`global-server-config.js` goes just inside the `config` folder
 ## config.js
 The example file is at [config_examples/config.js](https://github.com/pmlrsg/GISportal/blob/master/config_examples/config.js):
 
@@ -34,3 +35,18 @@ The example file is at [config_examples/config.js](https://github.com/pmlrsg/GIS
 | skipWelcomePage               | Always skip the welcome page, also skips T&C                                                                                                                                                        | boolean                                                            |              |
 | splashImage                   | The image that you would like to be displayed on the splash page                                                                                                                                    | URL                                                                |              |
 | startPageHTML                 | The HTML that you would like to be displayed on the splash welcome page.                                                                                                                            | HTML                                                               |              |
+
+Once these settings have been changed, they will be applied when any user (re)loads the portal. There is no need to restart node or anything.
+
+## global-config-server.js
+
+
+
+
+The example file is at [config_examples/global-config-server.js](https://github.com/pmlrsg/GISportal/blob/master/config_examples/global-config-server.js):
+
+| Variable | Description                                                                                                                                                              | Possible Values |
+|----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
+| appPort  | The port that the node application will run on                                                                                                                           | Int             |
+| redisURL | The URL of the redis database to be used                                                                                                                                 | URL             |
+| session  | An Object containing 'secret' (any secret string) and an 'age'  (The max age of a session).<br/>If age is set to 0, the session will be killed when the user closes a window | Object          |

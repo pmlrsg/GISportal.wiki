@@ -1,4 +1,3 @@
-# Configuration Settings
 Both `config.js` & `server-config.js` files go inside the domain specific folder for each portal you are running on an instance.
 `global-server-config.js` goes just inside the `config` folder
 

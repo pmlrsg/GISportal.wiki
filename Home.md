@@ -8,7 +8,7 @@ Welcome to the GISportal wiki!
 - [How to create a View](https://github.com/pmlrsg/GISportal/wiki/Views)
 - [Additional Indicator Information](Additional Indicator Information)
 - How to add vector layers
-- Analytics setup
+- [Analytics setup](https://github.com/pmlrsg/GISportal/wiki/Analytics)
 
 ## Instructions
 - How to manage layers using admin panel

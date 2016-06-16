@@ -1,5 +1,3 @@
-## Analytics ##
-
 **Enabling basic GA**
 
 Go to `config/site_settings/<domain>/config.js` and set `gisportal.config.analytics.active` to `true` and `gisportal.config.analytics.UATrackingId` to the tracking code of the project. Basic tracking is now enabled.

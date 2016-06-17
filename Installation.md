@@ -6,8 +6,6 @@
    ```
    git clone https://github.com/pmlrsg/GISportal.git GISportal
    cd GISportal
-   git submodule init
-   git submodule update
    ```
 
 2. **Install Dependencies**

@@ -11,4 +11,4 @@ Welcome to the GISportal wiki!
 - [Analytics setup](https://github.com/pmlrsg/GISportal/wiki/Analytics)
 
 ## Instructions
-- How to manage layers using admin panel
+- [How to manage layers using admin panel](https://github.com/pmlrsg/GISportal/wiki/Admin-Panel)

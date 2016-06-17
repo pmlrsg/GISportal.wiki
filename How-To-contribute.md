@@ -14,4 +14,5 @@ If you would like to contribute to the portal then you should follow the steps b
     2. Make sure that the event is handled in the [`src/js/collaboration-event-bindings.js`](https://github.com/pmlrsg/GISportal/blob/master/src/js/collaboration-event-bindings.js)
     3. Make sure that the trigger is caught inside the [`src/js/collaboration.js`](https://github.com/pmlrsg/GISportal/blob/master/src/js/collaboration.js) file and the corresponding action happens on the collaborations members side
   - If your changes effect the state of a users session
-    1. Make sure that the feature is added to the `saveState` and `loadState` functions inside the [`src/js/gisportal.js`](https://github.com/pmlrsg/GISportal/blob/master/src/js/gisportal.js) file 
+    1. Make sure that the feature is added to the `saveState` and `loadState` functions inside the [`src/js/gisportal.js`](https://github.com/pmlrsg/GISportal/blob/master/src/js/gisportal.js) file
+- All done? Great! Create a merge request and we will try to get your fix/ feature into the repo ASAP

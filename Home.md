@@ -23,8 +23,7 @@ HTML: **src/index.html** and **src/templates/**
 Written in **Node.js**, the middleware facilitates communication between the backend **OGC WxS** services and the web frontend. 
 
 ## Installation/Setup/Config
-- Installation - dependencies
-- Installation script
+- [Installation](https://github.com/pmlrsg/GISportal/wiki/Installation)
 - [Docker setup](https://github.com/pmlrsg/GISportal/wiki/Docker)
 - [Configuration](https://github.com/pmlrsg/GISportal/wiki/Config) - [client](https://github.com/pmlrsg/GISportal/wiki/Config#configjs), [server](https://github.com/pmlrsg/GISportal/wiki/Config#config-serverjs), [global](https://github.com/pmlrsg/GISportal/wiki/Config#global-config-serverjs)
 - [How to create a View](https://github.com/pmlrsg/GISportal/wiki/Views)

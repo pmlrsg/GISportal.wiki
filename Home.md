@@ -29,7 +29,7 @@ Written in **Node.js**, the middleware facilitates communication between the bac
 - [Configuration](https://github.com/pmlrsg/GISportal/wiki/Config) - [client](https://github.com/pmlrsg/GISportal/wiki/Config#configjs), [server](https://github.com/pmlrsg/GISportal/wiki/Config#config-serverjs), [global](https://github.com/pmlrsg/GISportal/wiki/Config#global-config-serverjs)
 - [How to create a View](https://github.com/pmlrsg/GISportal/wiki/Views)
 - [Additional Indicator Information](Additional Indicator Information)
-- How to add vector layers
+- [How to add vector layers](https://github.com/pmlrsg/GISportal/wiki/Vector-Layers)
 - [Analytics setup](https://github.com/pmlrsg/GISportal/wiki/Analytics)
 
 ## Instructions

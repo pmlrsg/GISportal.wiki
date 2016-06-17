@@ -79,7 +79,7 @@
 
 6. **Creating a configuration file**
     
-    The application configuration files are created in `config` and the easiest way to create one is to use the install script; run:
+    The application configuration files are created in `config` and the easiest way to create one is to use the [install script](https://github.com/pmlrsg/GISportal/wiki/Installation-Script); run:
     ``` 
     ./install.sh
     ```

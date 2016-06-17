@@ -33,3 +33,4 @@ Written in **Node.js**, the middleware facilitates communication between the bac
 
 ## Instructions
 - [How to manage layers using admin panel](https://github.com/pmlrsg/GISportal/wiki/Admin-Panel)
+- [Contributing to the repo](https://github.com/pmlrsg/GISportal/wiki/How-To-contribute)

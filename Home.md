@@ -24,13 +24,13 @@ Written in **Node.js**, the middleware facilitates communication between the bac
 
 ## Installation/Setup/Config
 - [Installation](Installation)
-- [Docker setup](https://github.com/pmlrsg/GISportal/wiki/Docker)
-- [Configuration](https://github.com/pmlrsg/GISportal/wiki/Config) - [client](https://github.com/pmlrsg/GISportal/wiki/Config#configjs), [server](https://github.com/pmlrsg/GISportal/wiki/Config#config-serverjs), [global](https://github.com/pmlrsg/GISportal/wiki/Config#global-config-serverjs)
-- [How to create a View](https://github.com/pmlrsg/GISportal/wiki/Views)
+- [Docker setup](Docker)
+- [Configuration](Config) - [client](Config#configjs), [server](Config#config-serverjs), [global](Config#global-config-serverjs)
+- [How to create a View](Views)
 - [Additional Indicator Information](Additional Indicator Information)
-- [How to add vector layers](https://github.com/pmlrsg/GISportal/wiki/Vector-Layers)
-- [Analytics setup](https://github.com/pmlrsg/GISportal/wiki/Analytics)
+- [How to add vector layers](Vector-Layers)
+- [Analytics setup](Analytics)
 
 ## Instructions
-- [How to manage layers using admin panel](https://github.com/pmlrsg/GISportal/wiki/Admin-Panel)
-- [Contributing to the repo](https://github.com/pmlrsg/GISportal/wiki/How-To-contribute)
+- [How to manage layers using admin panel](Admin-Panel)
+- [Contributing to the repo](How-To-contribute)

@@ -9,6 +9,7 @@ The example file is at [config_examples/view.json](https://github.com/pmlrsg/GIS
 | baseMap         | Would you like to display a different base map?                                                                                          | 'OSM'                         |
 | borders         | Would you like to display different border lines? (0 if none)                                                                            | 'countries_all_black'         |
 | bounds          | The bounds of the area you would like the view to zoom to (Must be in degrees)                                                           | [-10.723,49.219,2.637,62.402] |
+| date         | The date you would like the view to load                                                                          | '2009-11-22'         |
 | graticules      | Would you like to display lat/lon graticules?                                                                                            | true or false                 |
 | layerListFilter | This refines the layers you want to list                                                                                                 | See [below](#how-to-filter-layerlistfilter--layerloadfilter) for explaination    |
 | layerLoadFilter | This refines the layers you want to load (Know that if you have a list filter the load filter will have to match layers in the filtered) | See [below](#how-to-filter-layerlistfilter--layerloadfilter) for explaination    |

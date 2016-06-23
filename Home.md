@@ -34,3 +34,4 @@ Written in **Node.js**, the middleware facilitates communication between the bac
 ## Instructions
 - [How to manage layers using admin panel](Admin-Panel)
 - [Contributing to the repo](How-To-contribute)
+- [URL Parameter options](URL-Parameters)

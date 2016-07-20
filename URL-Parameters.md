@@ -8,6 +8,7 @@ There are a few different URL parameters that can be defined to load the portal 
 | url_name      | The URL Name for a variable you would like to load. If used in conjunction `wms_url` it will load the specific layer.                                         |
 | view          | The name of a view that you would like to load.                                                                                                               |
 | wms_url       | This can be defined to load data from a WMS URL.                                                                                                              |
+| date    | The date to be selected from temporal range |
 
 Here are some examples:
 

@@ -1,0 +1,2 @@
+Walkthroughs allow you to play back a set of pre-recorded steps on the portal. If walkthroughs are available they will be shown in the `User Dashboard`.
+If you are an admin user you will be able to record and edit walkthroughs.

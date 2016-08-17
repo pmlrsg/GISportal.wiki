@@ -33,3 +33,6 @@ To play a walkthrough you can select one from the dropdown on the User Dashboard
 You can also control the walkthrough using keyboard controls. `UP` and `LEFT` keys are used to go back a step. `Right` and `Down` keys are used to go forward. Pressing `SPACE` or `ENTER` will pause/play the walkthrough.
 
 When the walkthrough ends, you will be able to carry on from where you are, or go back to how it was before. If you want to stop the walkthrough early, click the `X`.
+
+## Management
+As a logged in admin you will be able to manage walkthroughs. To do this, click `Manage Walkthroughs` on the User Dashboard panel. This will bring up a list of all of the walkthroughs. You are then able to edit or delete the walkthroughs.

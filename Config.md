@@ -69,6 +69,9 @@ It goes in the domain folder: `config/site_settings/<domain>/config-server-templ
 | Variable | Description                                                                                                                           | Possible Values  |
 |----------|---------------------------------------------------------------------------------------------------------------------------------------|------------------|
 | admins   | A list of emails of users that you would like to have admin privileges on this portal                                                 | Array of Strings |
+| tokens | An object containing the authorised API tokens and email that they're linked to. An optional guest token where 'guest' is used instead of an email will enable guest access to the api. | Object |
+| logDir | The directory to store request logs for this domain. | String |
+| plottingDownloadDir | The directory to download netCDF files to for plotting. | String |
 | auth     | The google authentication settings for this portal (See [installation](install_script#auth)) | Object           |
 | cssFile  | The CSS file that you would like the portal to use. Options are in `html/css` (do not include '.css' or '.css.map' extension)           | String           |
 
